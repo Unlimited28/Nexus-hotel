@@ -1,0 +1,21 @@
+
+> nexus-hotel@0.1.0 dev
+> next dev --turbopack
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1302ms
+○ Compiling / ...
+ GET / 200 in 5.2s (compile: 4.2s, render: 978ms)
+ GET / 200 in 805ms (compile: 13ms, render: 792ms)
+ GET /rooms 200 in 1205ms (compile: 814ms, render: 391ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1591088398332-8a77d399c845?auto=format&fit=crop&q=80&w=800 404
+ GET /about 200 in 974ms (compile: 645ms, render: 329ms)
+ GET /amenities 200 in 1086ms (compile: 713ms, render: 373ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1550966842-28a2a2b9633e?auto=format&fit=crop&q=80&w=1200 404
+ GET /gallery 200 in 793ms (compile: 608ms, render: 185ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1550966842-28a2a2b9633e?auto=format&fit=crop&q=80&w=800 404
+ GET /contact 200 in 788ms (compile: 644ms, render: 143ms)
