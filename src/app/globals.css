@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 15 23 42;
+    --foreground: 248 250 252;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold text-background px-8 py-3 rounded-sm font-semibold transition-all duration-300 hover:bg-gold-light active:scale-95 inline-block text-center;
+  }
+
+  .btn-outline {
+    @apply border border-gold text-gold px-8 py-3 rounded-sm font-semibold transition-all duration-300 hover:bg-gold hover:text-background active:scale-95 inline-block text-center;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-6 py-20 lg:py-32;
+  }
+}
